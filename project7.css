@@ -1,0 +1,15 @@
+body {
+    font-family: 'poppins', sans-serif;
+    text-align: center;
+    margin-top: 50px;
+
+}
+h1 {
+    font-size: 32px;
+    color: darkblue;
+}
+
+h1 i {
+    color: orange;
+    margin-right: 10px;
+}

@@ -1,0 +1,8 @@
+/* Styling the box */
+.box {
+    width: 200px;          /* box width */
+    height: 200px;         /* box height */
+    border: 2px solid red; /* red border */
+    padding: 10px;         /* space inside border */
+    margin: 20px auto;     /* 20px top/bottom + center horizontally */
+}
